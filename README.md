@@ -1,0 +1,27 @@
+# Hi, I'm Fatima Shiraz 👋
+
+**Python & automation freelancer based in Kuala Lumpur, Malaysia.**
+I help small businesses stop doing repetitive work by hand: I collect data from the web, clean up messy spreadsheets, build automatic reports and dashboards, and connect apps with n8n and Power Automate workflows.
+
+- 🛠️ I work mostly with **Python, Pandas, n8n, Power BI, Microsoft Dynamics 365 and Copilot Studio**
+- 📊 What I deliver: clean Excel/CSV data, automatic reports, dashboards and no-code/low-code workflows
+- 🤖 In my AI projects, the AI reads and writes text, and plain code does the maths and the checks
+- 💬 I communicate by chat and email
+- 📫 fatimashiraz53@gmail.com · LinkedIn: _(link coming soon)_
+
+## Projects
+
+| Project | What it does for a business | Tech |
+|---|---|---|
+| [Multi-Store Sales Report](https://github.com/FatimaShiraz05/multistore-sales-report) | Combines Shopify, Daraz and WooCommerce exports into one clean Excel report with KPIs and charts. Every row it cannot trust is listed with the file, row number and reason | Python · Pandas · XlsxWriter |
+| [Quotes & Authors Scraper](https://github.com/FatimaShiraz05/quotes-scraper) | Scrapes a practice site politely (pagination + detail pages) and delivers a styled multi-sheet Excel file plus CSV/JSON | Python · Requests · BeautifulSoup · Pandas |
+| _More coming soon_ | n8n AI lead qualifier, invoice data extractor with a maths check, Streamlit dashboards | n8n · Streamlit · Ollama |
+
+## Skills
+
+**Main:** Python · Web Scraping · Data Extraction · Pandas · Data Analysis · Microsoft Excel · Process Automation · n8n · Power BI · Streamlit · Prompt Engineering · Microsoft Dynamics 365 · Copilot Studio
+
+**Also:** C++ · SDLC · Power Automate · Firebase · Figma · Android Studio
+
+---
+All demo projects use fictional sample data.
