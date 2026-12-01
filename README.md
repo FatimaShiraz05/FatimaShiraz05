@@ -13,6 +13,7 @@ I help small businesses stop doing repetitive work by hand: I collect data from 
 
 | Project | What it does for a business | Tech |
 |---|---|---|
+| [KL Grocery Price Tracker](https://github.com/FatimaShiraz05/kl-price-tracker) | Uses official PriceCatcher data (363k price records, 180 KL shops) to show which grocery prices are rising and which shops are cheapest. Produces an Excel report and a Streamlit dashboard, with every number checked by an independent script | Python · Pandas · Streamlit · Open data |
 | [Multi-Store Sales Report](https://github.com/FatimaShiraz05/multistore-sales-report) | Combines Shopify, Daraz and WooCommerce exports into one clean Excel report with KPIs and charts. Every row it cannot trust is listed with the file, row number and reason | Python · Pandas · XlsxWriter |
 | [Quotes & Authors Scraper](https://github.com/FatimaShiraz05/quotes-scraper) | Scrapes a practice site politely (pagination + detail pages) and delivers a styled multi-sheet Excel file plus CSV/JSON | Python · Requests · BeautifulSoup · Pandas |
 | _More coming soon_ | n8n AI lead qualifier, invoice data extractor with a maths check, Streamlit dashboards | n8n · Streamlit · Ollama |
