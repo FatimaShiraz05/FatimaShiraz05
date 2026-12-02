@@ -1,17 +1,17 @@
 # Hi, I'm Fatima Shiraz 👋
 
-**Python & automation freelancer based in Kuala Lumpur, Malaysia.**
-I help small businesses stop doing repetitive work by hand: I collect data from the web, clean up messy spreadsheets, build automatic reports and dashboards, and connect apps with n8n and Power Automate workflows.
+**Student in Kuala Lumpur, Malaysia. Open to internships in data, automation and software.**
 
-- 🛠️ I work mostly with **Python, Pandas, n8n, Power BI, Microsoft Dynamics 365 and Copilot Studio**
-- 📊 What I deliver: clean Excel/CSV data, automatic reports, dashboards and no-code/low-code workflows
+I like turning repetitive work into small, tested tools: reading data from websites and PDFs, cleaning messy spreadsheets, building dashboards and connecting apps with n8n.
+
+- 🛠️ I work mostly with **Python, Pandas, n8n, Power BI and Excel**
+- 🔍 I check results with a second script or known answers, and I write the limits and mistakes in each README
 - 🤖 In my AI projects, the AI reads and writes text, and plain code does the maths and the checks
-- 💬 I communicate by chat and email
 - 📫 fatimashiraz53@gmail.com · LinkedIn: _(link coming soon)_
 
 ## Projects
 
-| Project | What it does for a business | Tech |
+| Project | What it does | Tech |
 |---|---|---|
 | [KL Grocery Price Tracker](https://github.com/FatimaShiraz05/kl-price-tracker) · [**live demo**](https://kl-price-tracker.streamlit.app) | Uses official PriceCatcher data (363k price records, 180 KL shops) to show which grocery prices are rising and which shops are cheapest. Produces an Excel report and a Streamlit dashboard, with every number checked by an independent script | Python · Pandas · Streamlit · Open data |
 | [Power BI Branch Sales](https://github.com/FatimaShiraz05/powerbi-branch-sales) | One-page dashboard for a shop with three branches: sales, targets, growth and the branch that needs attention. 40 results checked against a separate Python calculation | Power BI · DAX · Power Query |
