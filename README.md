@@ -7,7 +7,7 @@ I like turning repetitive work into small, tested tools: reading data from websi
 - 🛠️ I work mostly with **Python, Pandas, n8n, Power BI and Excel**
 - 🔍 I check results with a second script or known answers, and I write the limits and mistakes in each README
 - 🤖 In my AI projects, the AI reads and writes text, and plain code does the maths and the checks
-- 📫 fatimashiraz53@gmail.com · LinkedIn: _(link coming soon)_
+- 📫 fatimashiraz53@gmail.com
 
 ## Projects
 
