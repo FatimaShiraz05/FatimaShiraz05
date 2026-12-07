@@ -32,6 +32,9 @@ I like turning repetitive work into small, tested tools: reading data from websi
 | [Tenancy renewal and rent tracker page](https://github.com/FatimaShiraz05/tenancy-renewal-tracker) · [**live demo**](https://fatimashiraz05.github.io/tenancy-renewal-tracker/) | One-file offline web page where a property agent pastes tenancy and payment CSVs and sees tenancies ending soon, rent in arrears and reminder text to copy | JavaScript · HTML · CSS |
 | [Laundry uncollected orders n8n workflow](https://github.com/FatimaShiraz05/laundry-uncollected-n8n) | n8n workflow for a laundry shop that reads the order list every morning and writes a CSV of orders ready but not collected, with storage fee, amount to collect and reminder text; the same code also runs with node | - |
 | [Construction cost vs budget Excel](https://github.com/FatimaShiraz05/construction-cost-budget) | Python tool that reads a renovation job's budget and cost CSVs and makes an Excel workbook with live SUMIFS formulas showing paid, invoiced, PO, forecast and remaining per work item, with OVER and WATCH flags | Python |
+| [AWS staff claims pipeline](https://github.com/FatimaShiraz05/aws-staff-claims-pipeline) | Serverless AWS pipeline (S3, Lambda, DynamoDB, SAM template) that checks staff claims CSVs against a company policy, saves each claim once and writes a report back to S3 | Python |
+| [Dynamics 365 lead sync](https://github.com/FatimaShiraz05/dynamics365-lead-sync) | Python tool that cleans website enquiries (email, Malaysian mobile, dates, duplicates) and creates or updates leads in Dynamics 365 through the Dataverse Web API with OAuth, retries and a dry run | Python |
+| [n8n overdue invoice chaser](https://github.com/FatimaShiraz05/n8n-invoice-chaser) | 9-node n8n workflow that every weekday sends each customer one reminder email for all unpaid invoices (soon, first, second, final), marks them only after sending, and saves a summary for the accounts team | - |
 
 ## Skills
 
