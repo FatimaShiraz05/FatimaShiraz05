@@ -35,6 +35,7 @@ I like turning repetitive work into small, tested tools: reading data from websi
 | [AWS staff claims pipeline](https://github.com/FatimaShiraz05/aws-staff-claims-pipeline) | Serverless AWS pipeline (S3, Lambda, DynamoDB, SAM template) that checks staff claims CSVs against a company policy, saves each claim once and writes a report back to S3 | Python |
 | [Dynamics 365 lead sync](https://github.com/FatimaShiraz05/dynamics365-lead-sync) | Python tool that cleans website enquiries (email, Malaysian mobile, dates, duplicates) and creates or updates leads in Dynamics 365 through the Dataverse Web API with OAuth, retries and a dry run | Python |
 | [n8n overdue invoice chaser](https://github.com/FatimaShiraz05/n8n-invoice-chaser) | 9-node n8n workflow that every weekday sends each customer one reminder email for all unpaid invoices (soon, first, second, final), marks them only after sending, and saves a summary for the accounts team | - |
+| [Power Automate Desktop sales merge](https://github.com/FatimaShiraz05/pad-sales-merge) | Power Automate Desktop flow that reads each branch's daily sales CSV from an inbox folder, counts receipts and totals sales per branch and for the chain, writes one summary.csv and moves each file to done so nothing is counted twice | Python |
 
 ## Skills
 
